@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dumisani Abrahm Baloyi | Backend & Cloud Engineer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Dumisani Abrahm Baloyi</h1>
+    <p>Backend & Cloud Software Engineer • C# / .NET • Distributed Systems • SQL</p>
+    <div class="links">
+      <a href="https://github.com/Dvmisani" target="_blank">GitHub (@Dvmisani)</a>
+      <a href="#projects">Projects</a>
+      <a href="#sandbox">Interactive API Sandbox</a>
+    </div>
+  </header>
+
+  <main id="projects" class="container">
+    <h2>Featured Engineering Systems</h2>
+    <div class="grid">
+      <article class="card">
+        <span class="badge">.NET 10 • SQL Server • EF Core</span>
+        <h3>FinTech Wallet & Double-Entry Ledger API</h3>
+        <p>ACID-compliant financial ledger implementing pessimistic row-level locking (<code>UPDLOCK, ROWLOCK</code>), SHA-256 payload idempotency keys, transactional outbox, and xUnit + Testcontainers integration suites.</p>
+        <div class="actions">
+          <a href="https://github.com/Dvmisani/FinTech-Wallet-Ledger-API" target="_blank">Source Code</a>
+          <button onclick="loadDemo('ledger')">Simulate API</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="badge">.NET 10 • Kafka • SignalR • CQRS</span>
+        <h3>Event-Driven Trading Exchange Backend</h3>
+        <p>Low-latency order-matching engine modeled on JSE/NASDAQ workflows using Apache Kafka event streaming, event sourcing, CQRS, and real-time SignalR order-book broadcasting.</p>
+        <div class="actions">
+          <a href="https://github.com/Dvmisani" target="_blank">Source Code</a>
+          <button onclick="loadDemo('exchange')">Simulate Order Match</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="badge">.NET • SQL Server • Vector + BM25</span>
+        <h3>Enterprise RAG Hybrid Search API</h3>
+        <p>Retrieval-Augmented Generation governance service combining semantic vector embeddings with keyword search, citation grounding, and tenant-level access filtering.</p>
+        <div class="actions">
+          <a href="https://github.com/Dvmisani" target="_blank">Source Code</a>
+          <button onclick="loadDemo('rag')">Simulate Query</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="badge">C# WinForms • Node.js • MySQL</span>
+        <h3>Grocery Ordering & Management System</h3>
+        <p>End-to-end care-home procurement platform pairing an administrative desktop dashboard with a mobile-friendly resident web ordering interface and normalized MySQL schema.</p>
+        <div class="actions">
+          <a href="https://github.com/Dvmisani" target="_blank">Source Code</a>
+          <button onclick="loadDemo('grocery')">Simulate Order</button>
+        </div>
+      </article>
+    </div>
+
+    <section id="sandbox" class="sandbox">
+      <h2>Live Static API Sandbox (Zero Cold-Start / Always Online)</h2>
+      <p>Select any project above to inspect realistic request/response payloads without relying on sleeping cloud containers.</p>
+      <pre id="output">{ "status": "Ready", "message": "Click 'Simulate' on any project card above." }</pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
